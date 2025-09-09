@@ -1,0 +1,114 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgba(0,0,0,0.2);
+}
+.container{
+    width: 90%;
+    height: 95vh;
+    background-color: whitesmoke;
+    
+}
+.big-card{
+    height: 85vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.card{
+    width: 350px;
+    height: 420px;
+    padding: 10px;
+    border-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+    /* margin-bottom: 5px; */
+}
+.card img{
+    width: 100%;
+    margin-bottom: 30px;
+    border-radius: 5px;
+}
+.card .text{
+    margin-top: 30px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.card .lien1{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    background-color: rgba(165, 42, 124, 0.171);
+    margin: 10px 0;
+    border-radius: 10px;
+}
+.card .lien2{
+    background-color: lightblue;
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+.card .lien3{
+    background-color: lightgreen;
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+.footer{
+    width: 20px;
+    height: 20px;
+    border: 1px dotted;
+    margin-top: 20px;
+    border-radius: 50%;
+}
+.responsive{
+    
+    background-color: black;
+    color: white;
+    width: 300px;
+    padding: 10px;
+    margin: auto;
+    font-size: 15px;
+    font-weight: bold;
+}
+@media screen and (max-width:768px){
+    .big-card{
+        flex-wrap: wrap;
+        gap: 10px;
+        overflow: auto;
+        justify-content: space-around;
+    }
+    .card{
+        width: 300px;
+        height: auto;
+        margin-bottom: 10px;
+        margin-top: 10px;
+    }
+    .container{
+      overflow: auto;
+    }
+}
+@media screen and (min-width:769px) and (max-width:1024px){
+    .big-card{
+        flex-wrap: wrap;
+        gap: 10px;
+        overflow: auto;
+        justify-content: space-around;
+    }
+    .card{
+        margin: 10px;
+    }
+}
